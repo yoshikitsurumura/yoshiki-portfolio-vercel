@@ -3,8 +3,8 @@ import Link from "next/link";
 import AnimatedBackground from "@/components/AnimatedBackground";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://umu.to"),
-  title: "umu.to | Page not found",
+  metadataBase: new URL("https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel"),
+  title: "yoshiki | Page not found",
 };
 
 export default async function NotFound() {

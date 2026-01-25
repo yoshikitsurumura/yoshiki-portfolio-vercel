@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://umu.to/sitemap.xml
+Sitemap: https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel/sitemap.xml

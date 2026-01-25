@@ -6,7 +6,7 @@ const timelineEvents = [
   {
     name: "Freelance",
     location: "Remote / Japan",
-    image: "/images/ai.webp",
+    image: "/CraneAI.png",
     events: [
       {
         title: "AI Solutions Architect",

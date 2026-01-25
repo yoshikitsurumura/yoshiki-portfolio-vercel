@@ -24,7 +24,7 @@ export async function generateMetadata({
   const t = await getTranslator(locale, ["metadata"]);
 
   return {
-    metadataBase: new URL("https://umu.to"),
+    metadataBase: new URL("https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel"),
     title: t("Title"),
     description: t("Description"),
     authors: {
@@ -51,21 +51,21 @@ export async function generateMetadata({
     openGraph: {
       title: t("Title"),
       description: t("Description"),
-      url: "https://umu.to",
-      siteName: "umu.to",
+      url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel",
+      siteName: "yoshiki portfolio",
       images: [
         {
-          url: "https://umu.to/logo_3x2_lg.png", // Must be an absolute URL
+          url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel/logo_3x2_lg.png", // Must be an absolute URL
           width: 1800,
           height: 1200,
         },
         {
-          url: "https://umu.to/logo_3x2.png", // Must be an absolute URL
+          url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel/logo_3x2.png", // Must be an absolute URL
           width: 900,
           height: 600,
         },
         {
-          url: "https://umu.to/logo_3x2_sm.png", // Must be an absolute URL
+          url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel/logo_3x2_sm.png", // Must be an absolute URL
           width: 600,
           height: 400,
         },
