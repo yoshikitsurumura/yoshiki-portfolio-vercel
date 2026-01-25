@@ -6,7 +6,7 @@
     }
   },
   "metadata": {
-    "Title": "Umut Karakulak's Portfolio: Web Development & Machine Learning",
+    "Title": "YOSHIKI TSURUMURA's Portfolio: Web Development & Machine Learning",
     "Description": "Someone who is passionate about experimenting with innovative, state of the art technologies. Currently working as a full-stack developer & tech lead with a touch of machine learning for good measure. Explore my portfolio and feel free to say hi!"
   },
   "home": {
@@ -25,9 +25,8 @@
     "About": "About Me",
     "Languages": "Languages",
     "languages": {
-      "Turkish": "Turkish (Native)",
-      "English": "English (Professional)",
-      "Japanese": "Japanese (Conversational)"
+      "English": "English (80%)",
+      "Japanese": "Japanese (Native)"
     },
     "Skills": "Skills",
     "skills": {
@@ -37,11 +36,12 @@
       "NestJS": "NestJS",
       "Next.js": "Next.js",
       "React": "React",
-      "tRPC": "tRPC",
       "HTML / CSS": "HTML / CSS",
       "Tailwind CSS": "Tailwind CSS",
       "SQL": "SQL",
-      "MongoDB": "MongoDB",
+      "JAVA": "JAVA",
+      "PHP": "PHP",
+      "Vector Databases": "Vector Databases",
       "Python": "Python",
       "FastAPI": "FastAPI",
       "NumPy": "NumPy",
@@ -49,10 +49,8 @@
       "Tensorflow": "Tensorflow",
       "RAG": "RAG",
       "LLMs": "LLMs",
-      "NLP": "NLP",
       "Computer Vision": "Computer Vision",
       "Machine Learning": "Machine Learning",
-      "AR / VR": "AR / VR",
       "Infrastructure": "Infrastructure",
       "System Design": "System Design",
       "DevOps": "DevOps",
@@ -68,90 +66,72 @@
       "Azure": "Azure",
       "AWS": "AWS",
       "Vercel": "Vercel",
-      "NewRelic": "NewRelic",
-      "Sentry": "Sentry",
-      "WorkOS": "WorkOS",
-      "Twilio": "Twilio",
-      "GTM": "GTM",
+      "Figma": "Figma",
       "Notion": "Notion",
-      "Jira": "Jira",
-      "PagerDuty": "PagerDuty",
+      "Codex": "Codex",
+      "Gemini": "Gemini",
+      "Antigravity": "Antigravity",
+      "Cursor": "Cursor",
+      "NotebookLM": "NotebookLM",
+      "Copilot": "Copilot",
+      "Dify": "Dify",
+      "n8n": "n8n",
       "Claude Code": "Claude Code",
       "Devin": "Devin"
     },
     "Work": "Work History",
     "work": {
-      "Wevnal Co.,Ltd": "Wevnal Co.,Ltd",
-      "Engineering Manager": "Engineering Manager (BOTCHAN AI Team)",
-      "Wevnal engineering manager work description": "Directly managed 10+ engineers in a flat organization, supporting growth through regular 1-on-1s, mentorship, and feedback. Recruited, interviewed and evaluated engineers, established team rules and practices, and collaborated closely with business stakeholders while promoting AI-driven development.",
-      "Tech Lead AICALL": "Tech Lead (Botchan AICALL)",
-      "Wevnal botchan AICALL work description": "Technical lead for Botchan AICALL, a call-based AI agent built using the OpenAI Realtime API. Active development from 0->1 phase, including system design, hands-on implementation, and code reviews. Established coding standards, development environments, and DevOps practices, while overseeing security, reliability, and observability.",
-      "Tech Lead AI": "Tech Lead (Botchan AI)",
-      "Wevnal botchan AI work description": "Technical lead for Botchan AI, a RAG-based chatbot. Owned system architecture and infrastructure, reduced technical debt, and led hands-on development, requirement definition, and code reviews. Acted as the primary technical contact for business teams and customers, overseeing security, incident response, reliability, and observability.",
-      "Wevnal responsibilities": "development, prototyping, system architecture, infrastructure, devops, testing, QA, security, code reviews, incident response, reliability, monitoring, customer support, hiring, mentorship, 1on1s, cross-team coordination, business support",
-      "DUNKSOFT Co.,Ltd": "Dunksoft Co.,Ltd",
-      "Full Stack Engineer": "Full Stack Engineer",
-      "Present": "Present",
-      "Dunksoft full stack work description": "Development lead and management of WeARee! a community creation platform for everyone. Association from ideation to 0→1 product creation, with hands-on development, product decisions, and direct customer communication.",
-      "Data Scientist": "Data Scientist",
-      "Dunksoft data science work description": "Research, data analysis, preparation and realization of in-house machine learning models and API's on a variety of problem domains.",
-      "Dunksoft responsibilities": "development, design, prototyping, system architecture, infrastructure, requirement definition, business strategy, customer relations, mentorship",
-      "obase": "obase",
-      "Software Engineering Intern": "Software Engineering Intern",
-      "obase intern description": "Played an active role on development of an ERP project for a large e-commerce company.",
-      "obase responsibilities": "development",
-      "Dunksoft intern description": "Development of an innovative video conferencing tool using Microsoft Kinect for pose estimation and speech analysis.",
-      "Dunksoft internship responsibilities": "development, design",
       "Freelance": "Freelance",
-      "Software Developer": "Software Developer",
-      "Freelance work description": "Intermittently worked as a freelancer for a wide variety of companies including Microsoft Turkey. Developing mostly windows applications using .NET framework.",
-      "Freelance responsibilities": "requirement definition, development, design, business relations"
+      "AI Solutions Architect": "AI Solutions Architect",
+      "Freelance_description": "Delivering high-end AI solutions as a specialized architect. I design and implement RAG systems, autonomous chatbots, and business automation workflows using state-of-the-art LLMs (Gemini, GPT-4, Claude). My focus encompasses the entire lifecycle from prompt engineering and guardrail implementation to deploying scalable Node.js backends, ensuring seamless integration into enterprise environments.",
+      "Freelance_responsibilities": "AI Agent Development, RAG Implementation, Chatbot Design, Business Automation, node.js",
+      "Risshi Co., Ltd.": "Risshi Co., Ltd.",
+      "Technical Director": "Technical Director",
+      "Risshi_description": "Led the comprehensive digital transformation of a 100+ student tutoring school. By replacing legacy paper workflows with automated Python and Google Apps Script systems, I visualized critical KPIs and optimized resource allocation. These data-driven strategies directly resulted in a 126% increase in student enrollment and a 202% growth in seasonal course revenue over 3 years.",
+      "Risshi_responsibilities": "DX Strategy, Python/GAS Automation, KPI Analysis, Team Management, Educational Consulting",
+      "Present": "Present"
     },
     "Education": "Education",
     "education": {
-      "Bachelor's degree, Computer Science Engineering": "Bachelor's degree, Computer Science Engineering"
+      "bachelor_description": "Bachelor of Engineering. Major in Material Physics & Sensor Technology. Specialized in quantitative data analysis and automated control systems for physical property characterization.",
+      "master_description": "Graduate Research in Physical Informatics & Sensor Systems. Conducted advanced research in material properties and processing."
     },
     "Projects": "Projects",
     "projects": {
-      "botchan_aicall": {
-        "title": "Botchan AICALL",
-        "subtitle": "Tech Lead",
-        "description": "A voice-to-voice AI phone agent built usings realtime API, enabling natural, low-latency conversations. It automates inbound calls such as inquiries, changes, and cancellations, helping reduce costs and improve response rates. The product supports custom scenario design, third-party integrations, reporting, and enterprise-grade security."
+      "risshi_dx": {
+        "title": "Educational Management DX System",
+        "subtitle": "Technical Director",
+        "description": "Spearheaded the digital transformation of school operations by building a custom CRM and KPI tracking system. Utilized Python for data analysis and Google Apps Script for workflow automation, reducing administrative overhead by 40%. This initiative provided real-time insights that drove a 227% increase in student numbers and a 380% revenue growth for seasonal courses."
       },
-      "botchan_ai": {
-        "title": "Botchan AI",
-        "subtitle": "Tech Lead",
-        "description": "A secure, scalable and reliable RAG-based AI chat system that delivers accurate, low-hallucination responses grounded in company data. It automates online customer support 24/7, improving response speed and reducing support costs through reliable, natural AI conversations. The product supports custom scenarios, reference data processing, reporting, and more."
+      "cram_school_bot": {
+        "title": "Student Support AI Platform",
+        "subtitle": "Product Manager",
+        "description": "Directed the development of a LINE-integrated AI chatbot and a comprehensive web portal to modernize student support. The system automates interaction logs, scheduling, and personalized feedback. By streamlining inquiry handling, we significantly improved student engagement and retention rates while reducing the burden on instructors."
       },
-      "wearee": {
-        "title": "WeARee!",
-        "subtitle": "Tech Lead & Project Management",
-        "description": "A SaaS platform where users can create interactive spaces, without any coding knowledge. WeARee! aims to provide fun and innovative tools for building communities, accessible to anyone from anywhere. These tools include AR events, web page creation, virtual tours, 3D models, stamp rallies, and much more."
+      "financial_discord": {
+        "title": "Financial Community AI Agent",
+        "subtitle": "Product Manager",
+        "description": "Architected and deployed a 24/7 financial advisor AI agent on Discord. The system integrates real-time market data with a curated knowledge base of 35+ financial principles. Built with Node.js and Gemini API, it features strict compliance guardrails to prevent unauthorized investment advice while maintaining a 90% automatic response rate."
       },
-      "crypto_tax": {
-        "title": "Cryptocurrency Tax Calculator",
-        "subtitle": "Personal Project",
-        "description": "Most famous tax calculators either did not have proper support for the platforms I've used or was not supporting Japanese tax formula. Domestic tools were too expensive to justify, with these excuses created my own tax calculator to practice my web dev."
+      "patto_ai": {
+        "title": "AI SaaS Backend Integration",
+        "subtitle": "Software Engineer",
+        "description": "Lead developer for the 'Patto AI' integration module, connecting AI agents with Google Workspace and Microsoft 365 APIs. Designed and implemented robust OAuth 2.0 authentication flows and error handling mechanisms. This re-usable 'custom node' architecture accelerated the deployment of AI capabilities across client environments."
       },
-      "buddy_19": {
-        "title": "Buddy-19",
-        "subtitle": "Personal Project",
-        "description": "A web app that has been created during initial months of COVID-19 lockdown. A platform where multiple people can watch videos, play games and even create custom flows together using web sockets. Meant as a complimentary app for online meetings, thus the name buddy-19."
+      "hospital_ocr": {
+        "title": "Medical Receipt AI-OCR",
+        "subtitle": "Product Manager",
+        "description": "Led the product vision for a high-precision medical receipt digitization system utilizing Gemini 1.5 Pro. Addressed the challenge of reading complex, handwritten medical notes by fine-tuning the prompt chain and validation logic. Achieved breakthrough accuracy that allowed for the automation of receipt processing tasks."
       },
-      "computer_vision": {
-        "title": "Computer Vision API",
-        "subtitle": "Development",
-        "description": "Developed a variety of machine learning APIs and models for internal use, specifically focusing on transparent image processing and analysis. With all the black-box steps of the deep neural networks are exposed in a human readable way as much as possible, ensuring clarity in the process."
+      "legacy_java": {
+        "title": "Legacy System Modernization",
+        "subtitle": "Backend Engineer",
+        "description": "Executed complex SQL optimization and Java backend development for a heavy industry manufacturer's core system. Successfully managed safe data migration and logic updates during large-scale batch processing, ensuring zero downtime and maintaining data integrity for critical manufacturing operations."
       },
-      "natural_language": {
-        "title": "Natural Language Understanding API",
-        "subtitle": "Development",
-        "description": "Developed a variety of machine learning APIs and models for natural language understanding, with a focus on the Japanese language for internal company use. This includes keyword extraction, summarization, similarity index, emotion analysis, and many more."
-      },
-      "music_generation": {
-        "title": "Artificial Musical Compositions Using Deep Belief Nets and Genetic Algorithms",
-        "subtitle": "Author",
-        "description": "As a graduation project, I've designed an innovative method for composing music using a hybrid structure. The fitness function of a genetic algorithm is constructed from a k-means filter of an unsupervised neural network output. This structure allows for the emulation of human behaviors without introducing any bias."
+      "legal_dify": {
+        "title": "AI Contract Review Agent",
+        "subtitle": "AI Solutions Engineer",
+        "description": "Developed an advanced contract review agent using Dify. The system parses uploaded PDF/Word documents, extracting paragraph structures, comments, and revisions. It automatically analyzes content against legal standards, visualizing complex contract data and significantly reducing manual review time."
       }
     },
     "Awards": "Awards",

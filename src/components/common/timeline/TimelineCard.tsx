@@ -32,7 +32,7 @@ export default async function TimelineCard({
               alt={name}
               width={60}
               height={60}
-              className="rounded-full"
+              className="object-contain"
             />
           ) : (
             <Icon name="ContactRound" className="size-10 text-secondary" />

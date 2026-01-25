@@ -3,15 +3,15 @@ import { Person, ProfilePage, WithContext } from "schema-dts";
 export const jsonLdProfilePage: WithContext<ProfilePage> = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  name: "Umut Karakulak",
+  name: "YOSHIKI TSURUMURA",
   image: "https://umu.to/images/icon2.png",
   mainEntity: {
     "@id": "#main-author",
     "@type": "Person",
-    name: "Umut Karakulak",
-    familyName: "Karakulak",
-    givenName: "Umut",
-    nationality: "Turkish",
+    name: "YOSHIKI TSURUMURA",
+    familyName: "TSURUMURA",
+    givenName: "YOSHIKI",
+    nationality: "Japanese",
     image: "https://umu.to/images/umut.webp",
     jobTitle: "Senior Specialist",
     worksFor: "株式会社wevnal",
@@ -35,7 +35,7 @@ export const jsonLdProfilePage: WithContext<ProfilePage> = {
     alumniOf: [
       {
         "@type": "EducationalOrganization",
-        name: "Yeditepe University",
+        name: "Kobe University",
       },
     ],
     award: [
@@ -49,10 +49,10 @@ export const jsonLdPerson: WithContext<Person> = {
   "@id": "#main-author",
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Umut Karakulak",
-  familyName: "Karakulak",
-  givenName: "Umut",
-  nationality: "Turkish",
+  name: "YOSHIKI TSURUMURA",
+  familyName: "TSURUMURA",
+  givenName: "YOSHIKI",
+  nationality: "Japanese",
   image: "https://umu.to/images/umut.webp",
   jobTitle: "Senior Specialist",
   worksFor: "株式会社wevnal",
@@ -76,7 +76,7 @@ export const jsonLdPerson: WithContext<Person> = {
   alumniOf: [
     {
       "@type": "EducationalOrganization",
-      name: "Yeditepe University",
+      name: "Kobe University",
     },
   ],
   award: [

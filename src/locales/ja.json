@@ -6,30 +6,29 @@
     }
   },
   "metadata": {
-    "Title": "Umut Karakulakのポートフォリオ: Web開発と機械学習",
-    "Description": "革新的で最先端のテクノロジーを実験することに情熱を持っています。現在はフルスタック開発者、そしてテックリードとして働きながら、機械学習に携わっています。ポートフォリオをご覧になり、お気軽にご連絡してください。"
+    "Title": "YOSHIKI TSURUMURA's Portfolio: Web Development & Machine Learning",
+    "Description": "Someone who is passionate about experimenting with innovative, state of the art technologies. Currently working as a full-stack developer & tech lead with a touch of machine learning for good measure. Explore my portfolio and feel free to say hi!"
   },
   "home": {
     "navigation": {
-      "About": "プロフィール",
-      "Projects": "開発",
-      "Contact": "問い合わせ"
+      "About": "About",
+      "Projects": "Projects",
+      "Contact": "Contact"
     },
     "hero": {
-      "Title": "Web開発と機械学習",
-      "Description": "革新的で最先端のテクノロジーを実験することに情熱を持っています。現在はフルスタック開発者、そしてテックリードとして働きながら、機械学習に携わっています。",
-      "Say hello!": "👋 お問い合わせ",
-      "Download CV": "履歴書",
-      "CV file": "umut_karakulak-cv_2026_ja.pdf"
+      "Title": "Web Development & Machine Learning",
+      "Description": "Someone who is passionate about experimenting with innovative, state of the art technologies. Currently working as a full-stack developer & tech lead with a touch of machine learning for good measure.",
+      "Say hello!": "👋 Say hello!",
+      "Download CV": "Download CV",
+      "CV file": "umut_karakulak-cv_2026_en.pdf"
     },
-    "About": "プロフィール",
-    "Languages": "言語",
+    "About": "About Me",
+    "Languages": "Languages",
     "languages": {
-      "Turkish": "トルコ語（母国語）",
-      "English": "英語（ビジネス）",
-      "Japanese": "日本語（上級）"
+      "English": "English (80%)",
+      "Japanese": "Japanese (Native)"
     },
-    "Skills": "スキル",
+    "Skills": "Skills",
     "skills": {
       "Javascript": "Javascript",
       "Typescript": "Typescript",
@@ -37,11 +36,12 @@
       "NestJS": "NestJS",
       "Next.js": "Next.js",
       "React": "React",
-      "tRPC": "tRPC",
       "HTML / CSS": "HTML / CSS",
       "Tailwind CSS": "Tailwind CSS",
       "SQL": "SQL",
-      "MongoDB": "MongoDB",
+      "JAVA": "JAVA",
+      "PHP": "PHP",
+      "Vector Databases": "Vector Databases",
       "Python": "Python",
       "FastAPI": "FastAPI",
       "NumPy": "NumPy",
@@ -49,18 +49,16 @@
       "Tensorflow": "Tensorflow",
       "RAG": "RAG",
       "LLMs": "LLMs",
-      "NLP": "自然言語処理",
-      "Computer Vision": "コンピュータビジョン",
-      "Machine Learning": "機械学習",
-      "AR / VR": "AR / VR",
-      "Infrastructure": "インフラ",
-      "System Design": "システム設計",
+      "Computer Vision": "Computer Vision",
+      "Machine Learning": "Machine Learning",
+      "Infrastructure": "Infrastructure",
+      "System Design": "System Design",
       "DevOps": "DevOps",
-      "Mentorship": "メンターシップ",
-      "Management": "マネジメント",
-      "Recruitment": "エンジニア採用"
+      "Mentorship": "Mentorship",
+      "Management": "Management",
+      "Recruitment": "Technical Recruitment"
     },
-    "Tools": "ツール・サービス",
+    "Tools": "Tools & Services",
     "tools": {
       "Git": "Git",
       "Linux": "Linux",
@@ -68,103 +66,85 @@
       "Azure": "Azure",
       "AWS": "AWS",
       "Vercel": "Vercel",
-      "NewRelic": "NewRelic",
-      "Sentry": "Sentry",
-      "WorkOS": "WorkOS",
-      "Twilio": "Twilio",
-      "GTM": "GTM",
+      "Figma": "Figma",
       "Notion": "Notion",
-      "Jira": "Jira",
-      "PagerDuty": "PagerDuty",
+      "Codex": "Codex",
+      "Gemini": "Gemini",
+      "Antigravity": "Antigravity",
+      "Cursor": "Cursor",
+      "NotebookLM": "NotebookLM",
+      "Copilot": "Copilot",
+      "Dify": "Dify",
+      "n8n": "n8n",
       "Claude Code": "Claude Code",
       "Devin": "Devin"
     },
-    "Work": "職歴",
+    "Work": "Work History",
     "work": {
-      "Wevnal Co.,Ltd": "株式会社wevnal",
-      "Engineering Manager": "Engineering Manager (BOTCHAN AI Team)",
-      "Wevnal engineering manager work description": "10名以上のエンジニアを直接マネジメント。定期的な1on1やメンタリング、フィードバックを通じて成長を支援。エンジニア採用・面接・評価を担当し、チームルールや開発プラクティスを整備。AI駆動開発を推進しつつ、ビジネスチームと密に連携。",
-      "Tech Lead AICALL": "Tech Lead (Botchan AICALL)",
-      "Wevnal botchan AICALL work description": "Realtime APIを利用した通話型AIエージェント「Botchan AICALL」のテックリード。0→1フェーズから開発に関わり、システム設計、ハンズオン実装、コードレビューを担当。コーディングルールや開発環境の改善、DevOpsを整備し、セキュリティ・信頼性・オブザーバビリティを担当。",
-      "Tech Lead AI": "Tech Lead (Botchan AI)",
-      "Wevnal botchan AI work description": "RAGベースのチャットボット「Botchan AI」のテックリード。システムアーキテクチャおよびインフラを担当し、技術的負債の削減とハンズオン開発を推進。要件定義やコードレビューを行い、ビジネスチームおよび顧客の技術窓口として、セキュリティ、障害対応、信頼性、オブザーバビリティを担当。",
-      "Wevnal responsibilities": "開発、プロトタイピング、システムアーキテクチャ、インフラ、DevOps、テスト、QA、セキュリティ、コードレビュー、インシデント対応、信頼性、オブザーバビリティ、顧客サポート、採用、メンターシップ、1on1、チーム間連携、ビジネスサポート",
-      "DUNKSOFT Co.,Ltd": "株式会社ダンクソフト",
-      "Full Stack Engineer": "フルスタックエンジニア",
-      "Present": "現在",
-      "Dunksoft full stack work description": "誰もが利用できるコミュニティ作成プラットフォーム「WeARee!」の開発リード兼運営。アイデア立案から0→1のプロダクト開発まで関わりリード開発、顧客との直接コミュニケーションを取りながら、プロダクトロードマップの作成。",
-      "Data Scientist": "データサイエンティスト",
-      "Dunksoft data science work description": "さまざまな問題領域に関する社内使用の機械学習モデルと API の調査、データ分析、準備、実現。",
-      "Dunksoft responsibilities": "開発, デザイン, プロトタイピング、システムアーキテクチャ、インフラ、要件定義、ビジネス戦略、顧客関係、メンターシップ",
-      "obase": "obase",
-      "Software Engineering Intern": "ソフトウェアエンジニアリングインターン",
-      "obase intern description": "大手EC企業のERPプロジェクトの開発に携わる。",
-      "obase responsibilities": "開発",
-      "Dunksoft intern description": "Microsoft Kinect を使用して姿勢推定と音声分析を行う革新的なビデオ会議ツールの開発。",
-      "Dunksoft internship responsibilities": "開発, デザイン",
-      "Freelance": "フリーランス",
-      "Software Developer": "ソフトウェア開発者",
-      "Freelance work description": "断続的に、Microsoft Turkey を含むさまざまな企業でフリーランサーとして働いていました。 主に.NET Frameworkを使用したWindowsアプリケーションの開発を行っています。",
-      "Freelance responsibilities": "要件定義, 開発, デザイン, ビジネス関係"
+      "Freelance": "Freelance",
+      "AI Solutions Architect": "AI Solutions Architect",
+      "Freelance_description": "AIソリューションアーキテクトとして、RAGシステム、自律型チャットボット、LLM（Gemini, GPT-4, Claude）を活用した業務自動化ワークフローの設計・実装を専門としています。プロンプトエンジニアリングやガードレールの実装から、スケーラブルなNode.jsバックエンドの構築まで、要件定義からデプロイまでを一貫して担当し、エンタープライズ環境への安全かつシームレスな統合を実現します。",
+      "Freelance_responsibilities": "AIエージェント開発, RAG実装, チャットボット設計, 業務自動化, Node.js",
+      "Risshi Co., Ltd.": "株式会社立志",
+      "Technical Director": "テクニカルディレクター",
+      "Risshi_description": "生徒数100名規模の学習塾における包括的なDXを主導しました。従来の紙ベースの業務フローをPythonおよびGASによる自動化システムに置き換え、KPIの可視化とリソース配分の最適化を実現。これらのデータ駆動型戦略により、3年間で生徒数は126%増、季節講習の売上は202%増という大幅な事業成長を達成しました。",
+      "Risshi_responsibilities": "DX戦略策定, Python/GAS自動化, KPI分析, チームマネジメント, 教育コンサルティング",
+      "Present": "現在"
     },
-    "Education": "学歴",
+    "Education": "Education",
     "education": {
-      "Bachelor's degree, Computer Science Engineering": "学士号、コンピュータサイエンス工学"
+      "bachelor_description": "Bachelor of Engineering. Major in Material Physics & Sensor Technology. Specialized in quantitative data analysis and automated control systems for physical property characterization.",
+      "master_description": "Graduate Research in Physical Informatics & Sensor Systems. Conducted advanced research in material properties and processing."
     },
-    "Projects": "開発",
+    "Projects": "Projects",
     "projects": {
-      "botchan_aicall": {
-        "title": "Botchan AICALL",
-        "subtitle": "テックリード",
-        "description": "Realtime APIを使った音声対音声のAI電話エージェント。問い合わせや変更、解約などの電話対応を自動化し、コスト削減と応答率向上を実現します。シナリオ設計、外部連携、レポート機能、エンタープライズ向けのセキュリティにも対応しています。"
+      "risshi_dx": {
+        "title": "学習塾向け経営DXシステム",
+        "subtitle": "テクニカルディレクター",
+        "description": "学習塾の運営DXを推進し、独自のCRMおよびKPI追跡システムを構築。Pythonによるデータ分析とGoogle Apps Scriptによるワークフロー自動化を組み合わせ、事務作業工数を40%削減しました。このリアルタイムな可視化基盤は、生徒数の227%増および季節講習売上の380%増という飛躍的な成果の土台となりました。"
       },
-      "botchan_ai": {
-        "title": "Botchan AI",
-        "subtitle": "テックリード",
-        "description": "企業データに基づいて、セキュア、正確でハルシネーションの少ない回答を行う、スケーラブルで信頼性の高いRAG型AIチャットシステム。24時間のオンライン対応を自動化し、自然なAI会話によって応答速度の向上とサポートコスト削減を実現します。シナリオ設計、参照データの処理、レポート機能などにも対応しています。"
+      "cram_school_bot": {
+        "title": "学習支援AIプラットフォーム",
+        "subtitle": "プロダクトマネージャー",
+        "description": "LINE統合型のAIチャットボットと包括的なWebポータルの開発を指揮。面談日程の自動調整や日次学習ログの自動集計機能を実装し、問い合わせ対応を効率化しました。これにより、講師の事務負担を軽減しつつ、生徒・保護者とのエンゲージメントを大幅に向上させました。"
       },
-      "wearee": {
-        "title": "WeARee!",
-        "subtitle": "テックリード・プロジェクトマネジメント",
-        "description": "ユーザーがコーディングの知識がなくてもインタラクティブなスペースを作成できる SaaS プラットフォーム。 WeARee! は、誰でもどこからでもアクセスできる、コミュニティを構築するための楽しく革新的なツールを提供することを目指しています。 これらのツールには、AR イベント、Web ページ作成、バーチャル ツアー、3D モデル、スタンプ ラリーなどが含まれます。"
+      "financial_discord": {
+        "title": "金融コミュニティAIエージェント",
+        "subtitle": "プロダクトマネージャー",
+        "description": "金融サロン向けの24時間稼働AIアドバイザーを設計・開発。Discord上で動作し、35以上の金融知識ベースとリアルタイムの市場データを統合して自動応答を行います。Node.jsとGemini APIで構築し、厳格な投資助言規制に準拠したガードレールを実装しつつ、ユーザーの問い合わせに対して90%の自動回答率を維持しています。"
       },
-      "crypto_tax": {
-        "title": "暗号通貨税計算ツール",
-        "subtitle": "個人プロジェクト",
-        "description": "ほとんどの有名な税金計算ツールは、私が使用したプラットフォームを適切にサポートしていないか、日本の税金計算式をサポートしていませんでした。 国内のツールを正当化するにはコストが高すぎました。これらのことから、Web 開発の練習のために独自の税金計算ツールを作成しました。"
+      "patto_ai": {
+        "title": "AI SaaS バックエンド統合",
+        "subtitle": "ソフトウェアエンジニア",
+        "description": "「Patto AI」におけるGoogle WorkspaceおよびMicrosoft 365 APIとの連携モジュールをリード開発。堅牢なOAuth 2.0認証フローとエラーハンドリング機構を設計・実装しました。この再利用可能な「カスタムノード」アーキテクチャにより、クライアント環境へのAI機能導入スピードが飛躍的に向上しました。"
       },
-      "buddy_19": {
-        "title": "Buddy-19",
-        "subtitle": "個人プロジェクト",
-        "description": "新型コロナウイルス感染症によるロックダウンの最初の数カ月間に作成されたウェブアプリ。 Web ソケットを使用して、複数の人がビデオを見たり、ゲームをプレイしたり、カスタム フローを一緒に作成したりできるプラットフォームです。 オンライン会議用の無料アプリとして意図されているため、buddy-19 という名前が付けられました。"
+      "hospital_ocr": {
+        "title": "医療レセプトAI-OCRシステム",
+        "subtitle": "プロダクトマネージャー",
+        "description": "Gemini 1.5 Proを活用した高精度な医療レセプト電子化システムのプロダクトビジョンを策定。複雑な手書き医師所見の読み取りという課題に対し、プロンプトチェーンと検証ロジックを最適化。実用レベルの認識精度を達成し、医療事務の自動化に貢献しました。"
       },
-      "computer_vision": {
-        "title": "コンピュータビジョンAPI",
-        "subtitle": "開発",
-        "description": "特に明確な画像の処理と分析に重点を置き、社内使用のためのさまざまな機械学習 API とモデルを開発しました。 ディープ ニューラル ネットワークのすべてのステップがブラックボックス化されているため、人間が判読できる方法で可能な限り公開されており、プロセスの明確性が確保されています。"
+      "legacy_java": {
+        "title": "基幹システムモダナイゼーション",
+        "subtitle": "バックエンドエンジニア",
+        "description": "重工業メーカーの基幹システムにおいて、複雑なSQL最適化とJavaバックエンド開発を実行。大規模なバッチ処理更新における安全なデータ移行とロジック改修を主導し、製造ラインに直結するクリティカルなシステムでゼロダウンタイムと完全なデータ整合性を維持しました。"
       },
-      "natural_language": {
-        "title": "自然言語理解 API",
-        "subtitle": "開発",
-        "description": "社内向けの日本語を中心に、自然言語理解のためのさまざまな機械学習APIやモデルを開発。 これには、キーワードの抽出、要約、類似性インデックス、感情分析などが含まれます。"
-      },
-      "music_generation": {
-        "title": "Deep Belief Networkと遺伝的アルゴリズムを使用した人工音楽作品",
-        "subtitle": "著者",
-        "description": "卒論として、ハイブリッド構造を使用した革新的な作曲方法を設計しました。 遺伝的アルゴリズムの適応度関数は、教師なしニューラル ネットワーク出力の k-means フィルターから構築されます。 この構造により、バイアスを導入することなく人間の行動をエミュレートすることができます。"
+      "legal_dify": {
+        "title": "AI契約書レビューエージェント",
+        "subtitle": "AIソリューションエンジニア",
+        "description": "Difyを活用した高度な契約書レビューエージェントを開発。PDFやWord形式の契約書を解析し、条項構造、コメント、変更履歴を自動抽出します。法的基準に基づく自動チェックを行い、複雑な契約データを可視化することで、レビュー業務の工数を大幅に削減しました。"
       }
     },
-    "Awards": "受賞歴",
+    "Awards": "Awards",
     "awards": {
       "odpt": {
-        "title": "東京公共交通オープンデータチャレンジINIAD特別賞",
-        "subtitle": "主催 東京ODPT、INIAD・2019年12月",
-        "description": "Sounds of Transport は、ODPT が提供する列車時刻表とカスタマイズ可能なマップ トリガーを利用して音楽を生成することで、東京の複雑な鉄道システムの背後にある複雑なハーモニーを紹介することを目的としています。"
+        "title": "Tokyo Public Transportation Open Data Challenge INIAD special innovation award",
+        "subtitle": "Issued by Tokyo ODPT, INIAD · Dec 2019",
+        "description": "Sounds of Transport aims to showcase the intricate harmony behind Tokyo's complex railway system by utilizing train schedules provided by ODPT and customizable map triggers to generate music."
       },
       "imagine_cup": {
-        "title": "Imagine Cup 2009ワールドファイナリスト",
-        "subtitle": "主催  Microsoft · 2009年7月",
-        "description": "CogoStuff の共同開発者、Imagine Cup Turkey 2009 のソフトウェア開発部門の優勝者、世界ファイナリスト。"
+        "title": "Imagine Cup 2009 World Finalist",
+        "subtitle": "Issued by Microsoft · Jul 2009",
+        "description": "Co-developer of CogoStuff, winner of Imagine Cup Turkey 2009 in software development branch, world finalist."
       }
     },
     "You can find me here!": "You can find me here!"

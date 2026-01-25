@@ -4,32 +4,22 @@ const links = [
   {
     title: "Email",
     icon: "MailOpen" as const,
-    url: "mailto:hi@umu.to",
+    url: "mailto:crane7112@gmail.com",
   },
   {
     title: "GitHub",
     icon: "Github" as const,
-    url: "https://github.com/umutto",
+    url: "https://github.com/yoshikitsurumura",
   },
   {
     title: "LinkedIn",
     icon: "Linkedin" as const,
-    url: "https://www.linkedin.com/in/umutto/",
+    url: "https://www.linkedin.com/in/yoshiki-turumura-06aa002a3/",
   },
   {
     title: "Wantedly",
     icon: "Waypoints" as const,
-    url: "https://www.wantedly.com/id/umut_karakulak",
-  },
-  {
-    title: "Stack Overflow",
-    icon: "Link" as const,
-    url: "https://stackoverflow.com/users/826970/umutto",
-  },
-  {
-    title: "Findy",
-    icon: "Search" as const,
-    url: "https://findy-code.io/share_profiles/vImEEtuwAaMoy",
+    url: "https://www.wantedly.com/id/yoshiki_turumura",
   },
 ];
 

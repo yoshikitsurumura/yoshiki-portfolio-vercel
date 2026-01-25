@@ -28,10 +28,7 @@ const skills = [
     title: "React",
     icon: "Wallpaper" as const,
   },
-  {
-    title: "tRPC",
-    icon: "Cable" as const,
-  },
+
   {
     title: "HTML / CSS",
     icon: "FileCodeCorner" as const,
@@ -45,7 +42,15 @@ const skills = [
     icon: "Database" as const,
   },
   {
-    title: "MongoDB",
+    title: "JAVA",
+    icon: "Coffee" as const,
+  },
+  {
+    title: "PHP",
+    icon: "Code" as const,
+  },
+  {
+    title: "Vector Databases",
     icon: "Database" as const,
   },
   {
@@ -76,10 +81,7 @@ const skills = [
     title: "LLMs",
     icon: "BrainCircuit" as const,
   },
-  {
-    title: "NLP",
-    icon: "BrainCircuit" as const,
-  },
+
   {
     title: "Computer Vision",
     icon: "BrainCircuit" as const,
@@ -88,10 +90,7 @@ const skills = [
     title: "Machine Learning",
     icon: "BrainCircuit" as const,
   },
-  {
-    title: "AR / VR",
-    icon: "Box" as const,
-  },
+
   {
     title: "Infrastructure",
     icon: "ServerCog" as const,

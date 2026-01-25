@@ -28,38 +28,48 @@ const tools = [
     title: "Vercel",
     icon: "ServerCog" as const,
   },
+
   {
-    title: "NewRelic",
-    icon: "Binoculars" as const,
-  },
-  {
-    title: "Sentry",
-    icon: "Binoculars" as const,
-  },
-  {
-    title: "WorkOS",
-    icon: "ContactRound" as const,
-  },
-  {
-    title: "Twilio",
-    icon: "PhoneCall" as const,
-  },
-  {
-    title: "GTM",
-    icon: "Computer" as const,
+    title: "Figma",
+    icon: "Figma" as const,
   },
   {
     title: "Notion",
     icon: "FolderKanban" as const,
   },
   {
-    title: "Jira",
-    icon: "FolderKanban" as const,
+    title: "Codex",
+    icon: "BrainCircuit" as const,
   },
   {
-    title: "PagerDuty",
-    icon: "Siren" as const,
+    title: "Gemini",
+    icon: "Sparkles" as const,
   },
+  {
+    title: "Antigravity",
+    icon: "Rocket" as const,
+  },
+  {
+    title: "Cursor",
+    icon: "MousePointer2" as const,
+  },
+  {
+    title: "NotebookLM",
+    icon: "Notebook" as const,
+  },
+  {
+    title: "Copilot",
+    icon: "Bot" as const,
+  },
+  {
+    title: "Dify",
+    icon: "Zap" as const,
+  },
+  {
+    title: "n8n",
+    icon: "Workflow" as const,
+  },
+
   {
     title: "Claude Code",
     icon: "BrainCircuit" as const,

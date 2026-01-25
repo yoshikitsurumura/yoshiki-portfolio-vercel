@@ -4,79 +4,39 @@ import { getTranslator } from "@/utils/localization";
 
 const projects = [
   {
-    key: "botchan_aicall",
-    image: "/images/aicall.webp",
-    links: [
-      {
-        url: "https://botchan.chat/product/aicall",
-        icon: "Link" as const,
-        title: "Website",
-      },
-    ],
+    key: "risshi_dx",
+    image: "/images/project_risshi_dx.png",
+    links: [],
   },
   {
-    key: "botchan_ai",
-    image: "/images/ai.webp",
-    links: [
-      {
-        url: "https://botchan.chat/product/ai",
-        icon: "Link" as const,
-        title: "Website",
-      },
-    ],
+    key: "cram_school_bot",
+    image: "/images/project_cram_bot.png",
+    links: [],
   },
   {
-    key: "wearee",
-    image: "/images/wearee.webp",
-    links: [
-      {
-        url: "https://wearee.jp",
-        icon: "Link" as const,
-        title: "Website",
-      },
-    ],
+    key: "financial_discord",
+    image: "/images/project_financial_discord.png",
+    links: [],
   },
   {
-    key: "crypto_tax",
-    image: "/images/crypto.webp",
-    links: [
-      {
-        url: "https://github.com/umutto/crypto-tax",
-        icon: "Github" as const,
-        title: "Repository",
-      },
-    ],
+    key: "patto_ai",
+    image: "/images/project_patto_backend.png",
+    links: [],
   },
   {
-    key: "buddy_19",
-    image: "/images/buddy.webp",
-    links: [
-      {
-        url: "https://github.com/umutto/buddy-19",
-        icon: "Github" as const,
-        title: "Repository",
-      },
-    ],
+    key: "hospital_ocr",
+    image: "/images/project_medical_ocr.png",
+    links: [],
   },
   {
-    key: "computer_vision",
-    image: "/images/cv.webp",
+    key: "legacy_java",
+    image: "/images/project_legacy_java.png",
+    links: [],
   },
   {
-    key: "natural_language",
-    image: "/images/nlp.webp",
-  },
-  {
-    key: "music_generation",
-    image: "/images/graduation_project.webp",
-    links: [
-      {
-        url: "/files/umut_karakulak-graduation_paper.pdf",
-        icon: "GraduationCap" as const,
-        title: "Paper",
-        isFileDownload: true,
-      },
-    ],
+    key: "legal_dify",
+    image: "/images/ai_contract_review.png",
+    links: [],
   },
 ];
 

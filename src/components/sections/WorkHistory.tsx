@@ -4,91 +4,32 @@ import { getTranslator } from "@/utils/localization";
 
 const timelineEvents = [
   {
-    name: "Wevnal Co.,Ltd",
-    location: "Tokyo, Japan",
-    image: "/images/wevnal.webp",
-    events: [
-      {
-        title: "Engineering Manager",
-        dateFrom: new Date("2025-09-01"),
-        dateTo: "present" as const,
-        description: "Wevnal engineering manager work description",
-      },
-      {
-        title: "Tech Lead AICALL",
-        dateFrom: new Date("2025-03-01"),
-        dateTo: "present" as const,
-        description: "Wevnal botchan AICALL work description",
-      },
-      {
-        title: "Tech Lead AI",
-        dateFrom: new Date("2024-05-01"),
-        dateTo: "present" as const,
-        description: "Wevnal botchan AI work description",
-      },
-    ],
-    footer: "Wevnal responsibilities",
-  },
-  {
-    name: "DUNKSOFT Co.,Ltd",
-    location: "Tokyo, Japan",
-    image: "/images/dunksoft.webp",
-    events: [
-      {
-        title: "Full Stack Engineer",
-        dateFrom: new Date("2020-01-01"),
-        dateTo: new Date("2024-04-30"),
-        description: "Dunksoft full stack work description",
-      },
-      {
-        title: "Data Scientist",
-        dateFrom: new Date("2017-01-01"),
-        dateTo: new Date("2020-01-01"),
-        description: "Dunksoft data science work description",
-      },
-    ],
-    footer: "Dunksoft responsibilities",
-  },
-  {
-    name: "obase",
-    location: "Istanbul, Turkey",
-    image: "/images/obase.webp",
-    events: [
-      {
-        title: "Software Engineering Intern",
-        dateFrom: new Date("2015-08-01"),
-        dateTo: new Date("2015-11-01"),
-        description: "obase intern description",
-      },
-    ],
-    footer: "obase responsibilities",
-  },
-  {
-    name: "DUNKSOFT Co.,Ltd",
-    location: "Tokyo, Japan",
-    image: "/images/dunksoft.webp",
-    events: [
-      {
-        title: "Software Engineering Intern",
-        dateFrom: new Date("2011-09-01"),
-        dateTo: new Date("2011-11-01"),
-        description: "Dunksoft intern description",
-      },
-    ],
-    footer: "Dunksoft internship responsibilities",
-  },
-  {
     name: "Freelance",
-    location: "Istanbul, Turkey",
+    location: "Remote / Japan",
+    image: "/images/ai.webp",
     events: [
       {
-        title: "Software Developer",
-        dateFrom: new Date("2007-01-01"),
-        dateTo: new Date("2010-01-01"),
-        description: "Freelance work description",
+        title: "AI Solutions Architect",
+        dateFrom: new Date("2024-04-01"),
+        dateTo: "present" as const,
+        description: "Freelance_description",
       },
     ],
-    footer: "Freelance responsibilities",
+    footer: "Freelance_responsibilities",
+  },
+  {
+    name: "Risshi Co., Ltd.",
+    location: "Kyoto, Japan",
+    image: "/rissi.png",
+    events: [
+      {
+        title: "Technical Director",
+        dateFrom: new Date("2021-11-01"),
+        dateTo: new Date("2025-03-31"),
+        description: "Risshi_description",
+      },
+    ],
+    footer: "Risshi_responsibilities",
   },
 ];
 
