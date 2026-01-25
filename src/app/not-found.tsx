@@ -3,7 +3,7 @@ import Link from "next/link";
 import AnimatedBackground from "@/components/AnimatedBackground";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel"),
+  metadataBase: new URL("https://yoshiki-portfolio-vercel.vercel.app"),
   title: "yoshiki | Page not found",
 };
 

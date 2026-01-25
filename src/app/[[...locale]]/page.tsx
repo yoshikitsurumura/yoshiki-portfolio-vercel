@@ -18,8 +18,13 @@ const navigationRoutes = [
   { name: "Contact", href: "#contact" },
 ];
 
-export default async function Home({ params }: { params?: { locale: localeKey } }) {
-  const locale = params?.locale || defaultLocale;
+export default async function Home({ params }: { params?: { locale: localeKey | localeKey[] } }) {
+  let locale = defaultLocale;
+  if (Array.isArray(params?.locale)) {
+    locale = params.locale[0] as localeKey;
+  } else if (params?.locale) {
+    locale = params.locale as localeKey;
+  }
   const t = await getTranslator(locale, ["home"]);
 
   return (

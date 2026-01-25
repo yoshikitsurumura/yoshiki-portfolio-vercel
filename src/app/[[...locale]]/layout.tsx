@@ -18,13 +18,18 @@ export async function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: {
-  params?: { locale: localeKey };
+  params?: { locale: localeKey | localeKey[] };
 }): Promise<Metadata> {
-  const locale = params?.locale || defaultLocale;
+  let locale = defaultLocale;
+  if (Array.isArray(params?.locale)) {
+    locale = params.locale[0] as localeKey;
+  } else if (params?.locale) {
+    locale = params.locale as localeKey;
+  }
   const t = await getTranslator(locale, ["metadata"]);
 
   return {
-    metadataBase: new URL("https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel"),
+    metadataBase: new URL("https://yoshiki-portfolio-vercel.vercel.app"),
     title: t("Title"),
     description: t("Description"),
     authors: {
@@ -51,21 +56,21 @@ export async function generateMetadata({
     openGraph: {
       title: t("Title"),
       description: t("Description"),
-      url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel",
+      url: "https://yoshiki-portfolio-vercel.vercel.app",
       siteName: "yoshiki portfolio",
       images: [
         {
-          url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel/logo_3x2_lg.png", // Must be an absolute URL
+          url: "https://yoshiki-portfolio-vercel.vercel.app/logo_3x2_lg.png", // Must be an absolute URL
           width: 1800,
           height: 1200,
         },
         {
-          url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel/logo_3x2.png", // Must be an absolute URL
+          url: "https://yoshiki-portfolio-vercel.vercel.app/logo_3x2.png", // Must be an absolute URL
           width: 900,
           height: 600,
         },
         {
-          url: "https://yoshikitsurumura.github.io/yoshiki-portfolio-vercel/logo_3x2_sm.png", // Must be an absolute URL
+          url: "https://yoshiki-portfolio-vercel.vercel.app/logo_3x2_sm.png", // Must be an absolute URL
           width: 600,
           height: 400,
         },
@@ -81,9 +86,14 @@ export default function LocaleLayout({
   params,
 }: Readonly<{
   children: React.ReactNode;
-  params?: { locale: localeKey };
+  params?: { locale: localeKey | localeKey[] };
 }>) {
-  const locale = params?.locale || defaultLocale;
+  let locale = defaultLocale;
+  if (Array.isArray(params?.locale)) {
+    locale = params.locale[0] as localeKey;
+  } else if (params?.locale) {
+    locale = params.locale as localeKey;
+  }
   return (
     <body lang={locale} className="bg-gradient-to-tl from-primary/25 min-h-screen">
       {children}
