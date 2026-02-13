@@ -11,17 +11,9 @@ export default async function EducationHistory({ locale }: { locale: localeKey }
       <EducationCard
         name="Kobe University"
         degree={t("bachelor_description")}
-        graduation={formatLocaleDate(locale, new Date(2016, 2, 1))}
+        graduation={formatLocaleDate(locale, new Date(2019, 2, 1))}
         image="/images/kobe_univ.png"
       />
-      <div className="mt-4">
-        <EducationCard
-          name="Kobe University Graduate School"
-          degree={t("master_description")}
-          graduation="2016 - 2017 (Research Period)"
-          image="/images/kobe_univ.png"
-        />
-      </div>
     </div>
   );
 }
